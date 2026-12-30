@@ -1,0 +1,13 @@
+# Keep secrets, local databases, and server runtime files out of Vercel uploads
+node_modules
+dist
+dist-ssr
+.env
+.env.local
+.env.*.local
+!.env.production
+server
+scripts
+.vscode
+*.log
+*.tsbuildinfo

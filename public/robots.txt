@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /enquiries
+Disallow: /design-system
+
+Sitemap: https://eagle-fms.com/sitemap.xml

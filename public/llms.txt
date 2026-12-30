@@ -1,0 +1,46 @@
+# Eagle GFS — Global Facility Solution Pvt. Ltd.
+
+> Facility Management Services & Commercial Material Supply headquartered in Wilson Garden, Bengaluru, India.
+
+- Legal Name: Global Facility Solution Pvt. Ltd. (Eagle GFS)
+- Website: https://eagle-fms.com/
+- Phone: +91 95389 98799
+- Email: lingam@eaglegroupsindia.com
+- Address: #40, 2nd Floor, Batavia Heritage, 10th Cross Road, Lakkasandra Extension, Wilson Garden, Bengaluru - 560027, Karnataka, India
+- Business Hours: Monday–Saturday, 09:30–18:30 IST
+
+## Core Pages
+- [Home](https://eagle-fms.com/): Company overview, quick quote/site-visit modals, sector highlights, and key KPIs.
+- [Services](https://eagle-fms.com/services): 12 in-house facility management & maintenance trades.
+- [Materials Supply](https://eagle-fms.com/products): 11 commercial procurement & bulk replenishment categories spanning 80+ partner brands.
+- [AMC Services](https://eagle-fms.com/amc-services): Annual Maintenance Contracts with SLA response guarantees across India.
+- [About Us](https://eagle-fms.com/about): Managing Director message, leadership team, mission, and reach across 20+ cities.
+- [Facility Insights Blog](https://eagle-fms.com/blog): Practical guides on facility maintenance, electrical safety, washroom sensor AMCs, and bulk procurement.
+- [Contact Us](https://eagle-fms.com/contact): Direct site visit request form, customer feedback form, and Wilson Garden Bengaluru map.
+
+## 12 Facility Management Services
+- [Electricals & Electronics](https://eagle-fms.com/services/electricals-electronics)
+- [Plumbing](https://eagle-fms.com/services/plumbing)
+- [Carpentry](https://eagle-fms.com/services/carpentry)
+- [Painting](https://eagle-fms.com/services/painting)
+- [Welding](https://eagle-fms.com/services/welding)
+- [Fabrication](https://eagle-fms.com/services/fabrication)
+- [Civil Works](https://eagle-fms.com/services/civil)
+- [Toughened Glass](https://eagle-fms.com/services/toughened-glass)
+- [Vinyl & Film](https://eagle-fms.com/services/vinyl-film)
+- [Carpet & Chair Shampooing](https://eagle-fms.com/services/carpet-chair-shampooing)
+- [Tiles & Marble Works](https://eagle-fms.com/services/tiles-marble-work)
+- [Urinal & Water Tap Sensor AMC](https://eagle-fms.com/services/urinal-water-tap-sensor-amc)
+
+## 11 Commercial Material Supply Categories
+- [Electricals & Lightings](https://eagle-fms.com/products/electricals-lightings)
+- [Plumbing & Sanitaryware](https://eagle-fms.com/products/plumbing-sanitaryware)
+- [Carpentry Tools](https://eagle-fms.com/products/carpentry-tools)
+- [Hardware & Painting](https://eagle-fms.com/products/hardware-painting)
+- [Cutlery & Crockeries](https://eagle-fms.com/products/cutlery-crockeries)
+- [Housekeeping Materials](https://eagle-fms.com/products/housekeeping-materials)
+- [Office Equipments](https://eagle-fms.com/products/office-equipments)
+- [Stationery Materials](https://eagle-fms.com/products/stationery-materials)
+- [Pantry Materials](https://eagle-fms.com/products/pantry-materials)
+- [Electronics Materials](https://eagle-fms.com/products/electronics-materials)
+- [Tools & Equipment](https://eagle-fms.com/products/tools-equipment)
